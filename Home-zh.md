@@ -7,9 +7,8 @@ i18n Mage 是一款 VSCode 插件，帮助前端开发者高效管理多语言�
 - [快速上手指南](Getting-Started-zh)
 
 ## 🔧 模块说明
-- [装饰器控制器 (DecoratorController)](DecoratorController-zh)
-- [解析器 (Parser)](Parser-zh)
-- [Webview 页面](Webview-zh)
+- [全局扫描配置](GlobalConfig-zh)
+- [配置](Config-zh)
 
 ## ❓ 常见问题
 - [FAQ 常见问题](FAQ-zh)
