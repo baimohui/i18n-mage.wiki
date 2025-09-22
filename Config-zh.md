@@ -54,7 +54,7 @@
 
 设置 DeepSeek 翻译 API 密钥。
 
-### `i18n-mage.translationServices.baiduApiId`
+### `i18n-mage.translationServices.baiduAppId`
 
 设置百度翻译开放平台开发者 APP ID。
 
