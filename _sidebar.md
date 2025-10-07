@@ -2,8 +2,8 @@
 
 ## 📚 文档语言 | Document Language
 
-- 🇨🇳 [中文文档](zh/Home)
-- 🇺🇸 [English Documentation](en/Home)
+- 🇨🇳 [中文文档](./zh/Home)
+- 🇺🇸 [English Documentation](./en/Home)
 
 ---
 
